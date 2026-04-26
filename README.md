@@ -1,33 +1,27 @@
-Hi there 👋  
-I'm Fidhela, an Informatics student at Telkom University who is currently exploring Computer Vision and Machine Learning.
+## Hi there 👋  
 
-I’m still learning and growing in this field, and I enjoy building small projects to understand how AI actually works in real applications.
+I'm **Fidhela**, an Informatics student at Telkom University exploring **Computer Vision** and **Machine Learning**.  
+I love experimenting with AI models and learning how they work in real-world applications.
 
-🔭 Currently Working On
-- Object detection and tracking using YOLO  
-- Human pose estimation for public activity recognition  
-- Machine learning classification models 
-- Experimenting with different datasets and improving model performance  
+### 🔭 What I'm Building
+- Object detection & tracking using **YOLO**
+- Human pose estimation for activity recognition
+- Classification models with various ML algorithms
 
-🌱 Currently Learning
-- Deep learning architectures (CNN, transfer learning, etc.)  
-- Computer vision applications in real-world problems  
-- Data preprocessing, augmentation, and model optimization  
-- How to improve model generalization and reduce overfitting  
+### 🌱 What I'm Learning
+- Deep learning architectures
+- Model optimization & hyperparameter tuning
+- Data augmentation strategies
+- End-to-end ML pipelines (data → model → deployment)
 
-🧠 What I'm Exploring Right Now
-- Trying out different model architectures and comparing results  
-- Learning how to tune hyperparameters properly  
-- Understanding evaluation metrics beyond just accuracy  
-- Exploring how AI systems are built end-to-end (from data → model → deployment)
+### 🛠️ Tech Stack
+**Languages:** Python, Java, Go, C++  
+**ML/CV:** YOLO, OpenCV, MediaPipe, Scikit-learn, TensorFlow  
+**Tools:** Git, VS Code, Google Colab
 
-🛠️ Tech Stack
-Languages: Python, Java, Go, C++  
-ML/CV: YOLO, OpenCV, MediaPipe, Scikit-learn, TensorFlow/Keras  
-Tools: Git, VS Code, Google Colab  
+### 📫 Let's Connect
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/fidhelags)
+[![Email](https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail)](mailto:fidhelags@student.telkomuniversity.ac.id)
 
-📫 How to Reach Me
-LinkedIn: linkedin.com/in/fidhelags  
-Email: fidhelags@student.telkomuniversity.ac.id  
-
-💡 Still learning, still experimenting — building AI step by step, one project at a time.
+---
+💡 *Learning by building — one model at a time*
