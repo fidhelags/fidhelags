@@ -1,27 +1,27 @@
-## Hi there 👋  
+Hi there 👋  
+I'm Fidhela, an Informatics student at Telkom University exploring Computer Vision and Machine Learning.
 
-I'm **Fidhela**, an Informatics student at Telkom University exploring **Computer Vision** and **Machine Learning**.  
-I love experimenting with AI models and learning how they work in real-world applications.
+I enjoy building small AI projects to understand how models actually work beyond theory — especially in real-world use cases.
 
-### 🔭 What I'm Building
-- Object detection & tracking using **YOLO**
-- Human pose estimation for activity recognition
-- Classification models with various ML algorithms
+🔭 What I'm Building
+- Object detection & tracking using YOLO  
+- Human pose estimation for activity recognition  
+- Classification models using different ML approaches  
+- Experimenting with real datasets to improve model performance  
 
-### 🌱 What I'm Learning
+🌱 What I'm Learning
 - Deep learning architectures
-- Model optimization & hyperparameter tuning
-- Data augmentation strategies
-- End-to-end ML pipelines (data → model → deployment)
+- Model optimization & hyperparameter tuning  
+- Data augmentation and preprocessing techniques  
+- Building end-to-end ML pipelines (data → training → deployment)  
 
-### 🛠️ Tech Stack
-**Languages:** Python, Java, Go, C++  
-**ML/CV:** YOLO, OpenCV, MediaPipe, Scikit-learn, TensorFlow  
-**Tools:** Git, VS Code, Google Colab
+🛠️ Tech Stack
+Languages: Python, Java, Go, C++  
+ML/CV: YOLO, OpenCV, MediaPipe, Scikit-learn, TensorFlow/Keras  
+Tools: Git, VS Code, Google Colab  
 
-### 📫 Let's Connect
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/fidhelags)
-[![Email](https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail)](mailto:fidhelags@student.telkomuniversity.ac.id)
+📫 Let's Connect
+LinkedIn: linkedin.com/in/fidhelags  
+Email: fidhelags@student.telkomuniversity.ac.id  
 
----
-💡 *Learning by building — one model at a time*
+💡 Learning by building — improving one model at a time.
